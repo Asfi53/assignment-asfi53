@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar, .sidebar, .footer, .div4, .div5 {
+    border: 1px solid black;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 180px 1fr 1fr 1fr 1fr;
+  grid-template-rows: 70px 1fr 1fr 1fr 50px;
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.navbar { 
+  grid-area: 1 / 1 / 2 / 6; 
+  background-color: #d1157d;
+  color: #2F2F2F;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#d2 a{
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+}
+
+#d1 img{
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.sidebar { 
+  grid-area: 2 / 1 / 6 / 2; 
+  background-color: #e6ebec;
+  color: #034078;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 20px;
+  gap: 25px;
+  font-size: 18px;
+}
+
+.sidebar #d3, .sidebar #d4, .sidebar #d5 {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.sidebar #d6 {
+  margin-left: 20px;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.footer { 
+  grid-area: 5 / 2 / 6 / 6; 
+  background-color: #CAF0F8;
+  color: #023E8A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.div4 { 
+  grid-area: 2 / 2 / 5 / 4; 
+  background-color: #FF70A6;
+  color: #3D0A45;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.div4 h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.div4 p {
+  font-size: 18px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+
+.div5 { 
+  grid-area: 2 / 4 / 5 / 6; 
+  background-color: #FFD6A5;
+  color: #5F370E;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.gameboard {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  grid-template-rows: repeat(5, 70px);
+  gap: 15px;
+}
+
+
+.g1, .g2, .g3, .g4, .g5, .g6, .g7, .g8, .g9, .g10, .g11, .g12, .g13, .g14, .g15 {
+  border: 1px solid black;
+  width: 70px;
+  height: 70px;
+  box-shadow: 0 0 5px #000000;
+  transition: transform 0.2s ease;
+  background-color: white;
+}
+
+.gameboard img {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.gameboard img:hover {
+  transition-delay: 0.5s;
+  opacity: 1;
+}
+
+.g1:hover, .g2:hover, .g3:hover, .g4:hover, .g5:hover, .g6:hover, .g7:hover, 
+.g8:hover, .g9:hover, .g10:hover, .g11:hover, .g12:hover, .g13:hover, .g14:hover, .g15:hover {
+  background-color:rgb(211, 92, 185);
+  cursor: pointer;
+  transform: scale(1.1);
+}
